@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vexella - AI Automation Solutions</title>
+<style>
+  /* Reset & fonts */
+  * { margin:0; padding:0; box-sizing:border-box; font-family: 'Arial', sans-serif; }
+  body { background-color:#000; color:#fff; line-height:1.6; }
+
+  a { color:#00f; text-decoration:none; }
+
+  .container { width:90%; max-width:1200px; margin:0 auto; }
+
+  /* Hero */
+  .hero { display:flex; flex-direction:column; justify-content:center; align-items:center; height:100vh; text-align:center; background: linear-gradient(135deg, #000000 0%, #001a33 100%); }
+  .hero h1 { font-size:3rem; color:#00f; margin-bottom:1rem; text-shadow: 0 0 10px #00f; }
+  .hero p { font-size:1.2rem; margin-bottom:2rem; }
+  .hero .buttons a { padding:1rem 2rem; margin:0 1rem; border:2px solid #00f; border-radius:8px; color:#00f; font-weight:bold; transition:0.3s; }
+  .hero .buttons a:hover { background-color:#00f; color:#000; }
+
+  /* Sections */
+  section { padding:5rem 0; }
+  section h2 { font-size:2rem; color:#00f; margin-bottom:1.5rem; text-align:center; }
+  section p { max-width:800px; margin:0 auto 2rem auto; text-align:center; }
+
+  /* Pricing */
+  .pricing { display:flex; flex-wrap:wrap; justify-content:center; gap:2rem; }
+  .package { background:#001a33; padding:2rem; border-radius:15px; text-align:center; width:250px; box-shadow:0 0 20px #00f; transition: transform 0.3s; }
+  .package:hover { transform: translateY(-10px); }
+  .package h3 { color:#00f; margin-bottom:1rem; }
+  .package ul { list-style:none; margin-bottom:1.5rem; }
+  .package ul li { margin:0.8rem 0; }
+  .package a { display:inline-block; padding:0.8rem 1.5rem; border:2px solid #00f; border-radius:8px; color:#00f; font-weight:bold; transition:0.3s; }
+  .package a:hover { background-color:#00f; color:#000; }
+
+  /* Features */
+  .features { display:flex; flex-wrap:wrap; justify-content:center; gap:2rem; }
+  .feature { background:#001a33; padding:2rem; border-radius:15px; text-align:center; width:220px; box-shadow:0 0 15px #00f; transition: transform 0.3s; }
+  .feature:hover { transform: translateY(-8px); }
+  .feature h4 { color:#00f; margin-bottom:1rem; }
+
+  /* Footer */
+  footer { background:#000; color:#00f; padding:2rem 0; text-align:center; font-size:0.8rem; }
+  footer a { margin:0 0.5rem; font-size:0.9rem; }
+
+  /* Responsive */
+  @media(max-width:768px){ .pricing, .features { flex-direction:column; align-items:center; } }
+</style>
+</head>
+<body>
+
+<!-- Hero Section -->
+<section class="hero">
+  <h1>Smart Automation for Faster Growth</h1>
+  <p>We build AI & automation systems that respond instantly, save time, and boost your sales.</p>
+  <div class="buttons">
+    <a href="https://wa.me/201288943753" target="_blank">Get Started</a>
+    <a href="#packages">See Packages</a>
+  </div>
+</section>
+
+<!-- About Us -->
+<section id="about">
+  <h2>About Vexella</h2>
+  <p>
+    At Vexella, we believe automation should be more than just tools – it should be built on a deep understanding of your business.<br><br>
+    I’m <strong>Adham Bayad, CEO of Vexella</strong>, and I bring solid experience in <strong>Data Analysis</strong> and <strong>Media Buying</strong>. This allows me to understand your numbers, your marketing, and your customers — so I can design automation systems that actually drive growth.<br><br>
+    Whether you run a <strong>clinic, café, restaurant, online store, or brand</strong>, Vexella delivers tailored solutions that give you <strong>faster responses, smarter insights, and measurable results</strong>.
+  </p>
+</section>
+
+<!-- Packages -->
+<section id="packages">
+  <h2>Packages & Pricing</h2>
+  <div class="pricing">
+    <div class="package">
+      <h3>Starter</h3>
+      <p>2,500 EGP / $50 per month</p>
+      <ul>
+        <li>Basic chatbot automation</li>
+        <li>WhatsApp & Instagram integration</li>
+        <li>24/7 auto-response</li>
+      </ul>
+      <a href="https://wa.me/201288943753" target="_blank">Subscribe Now</a>
+    </div>
+    <div class="package">
+      <h3>Growth</h3>
+      <p>4,500 EGP / $90 per month</p>
+      <ul>
+        <li>Advanced chatbot automation</li>
+        <li>Booking & scheduling system</li>
+        <li>Email + SMS automation</li>
+        <li>Monthly performance report</li>
+      </ul>
+      <a href="https://wa.me/201288943753" target="_blank">Subscribe Now</a>
+    </div>
+    <div class="package">
+      <h3>Pro</h3>
+      <p>7,000 EGP / $140 per month</p>
+      <ul>
+        <li>Full automation suite (chatbot, booking, CRM)</li>
+        <li>Multi-channel integration (WhatsApp, Instagram, Facebook, Website)</li>
+        <li>AI-powered insights & analytics</li>
+        <li>Dedicated support</li>
+      </ul>
+      <a href="https://wa.me/201288943753" target="_blank">Subscribe Now</a>
+    </div>
+  </div>
+</section>
+
+<!-- Features -->
+<section id="features">
+  <h2>Why Choose Vexella?</h2>
+  <div class="features">
+    <div class="feature">
+      <h4>⚡ Instant Response</h4>
+      <p>Never lose a customer again</p>
+    </div>
+    <div class="feature">
+      <h4>📊 Data-Driven</h4>
+      <p>Built with marketing + analytics expertise</p>
+    </div>
+    <div class="feature">
+      <h4>🚀 Scalable Growth</h4>
+      <p>From small brands to big businesses</p>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta">
+  <h2>Ready to Automate Your Business?</h2>
+  <div class="buttons">
+    <a href="https://wa.me/201288943753" target="_blank">Start Now</a>
+    <a href="mailto:adhambayad300@gmail.com">Book Free Consultation</a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>© 2025 Vexella – Built by Adham Bayad (CEO)</p>
+  <p>
+    <a href="https://wa.me/201288943753" target="_blank">WhatsApp</a> | 
+    <a href="https://www.instagram.com/3dham_v1" target="_blank">Instagram</a> | 
+    <a href="mailto:adhambayad300@gmail.com">Email</a>
+  </p>
+</footer>
+
+</body>
+</html>
+
